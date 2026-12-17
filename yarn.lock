@@ -895,12 +895,12 @@ __metadata:
   linkType: hard
 
 "qs@npm:^6.10.3, qs@npm:^6.11.0":
-  version: 6.16.0
-  resolution: "qs@npm:6.16.0"
+  version: 6.17.2
+  resolution: "qs@npm:6.17.2"
   dependencies:
     es-define-property: ^1.0.1
     side-channel: ^1.1.1
-  checksum: fb97665d1b481fadbcb17cc056f1af95ae93328195bf9536a56142137f4d9cc16fe2a1dab9cd17186c9fa69a7e6fa64a3766f71ffaa7c248ec5555f34d21047b
+  checksum: bfcafdd4a8b60fe148e4edc2bdc52163762cf87f924482d56c433e172cc16be01e44cffdd39b9cf8dc40335cd6c012389f44b252953f51c12d860cf893aca7cd
   languageName: node
   linkType: hard
 
