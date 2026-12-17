@@ -526,7 +526,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["dezalgo", "npm:1.0.4"],\
             ["hexoid", "npm:1.0.0"],\
             ["once", "npm:1.4.0"],\
-            ["qs", "npm:6.16.0"]\
+            ["qs", "npm:6.17.2"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -1060,10 +1060,10 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]\
       ]],\
       ["qs", [\
-        ["npm:6.16.0", {\
-          "packageLocation": "./.yarn/cache/qs-npm-6.16.0-160b61647c-fb97665d1b.zip/node_modules/qs/",\
+        ["npm:6.17.2", {\
+          "packageLocation": "./.yarn/cache/qs-npm-6.17.2-5960efb402-bfcafdd4a8.zip/node_modules/qs/",\
           "packageDependencies": [\
-            ["qs", "npm:6.16.0"],\
+            ["qs", "npm:6.17.2"],\
             ["es-define-property", "npm:1.0.1"],\
             ["side-channel", "npm:1.1.1"]\
           ],\
@@ -1193,7 +1193,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["formidable", "npm:2.1.2"],\
             ["methods", "npm:1.1.2"],\
             ["mime", "npm:2.6.0"],\
-            ["qs", "npm:6.16.0"],\
+            ["qs", "npm:6.17.2"],\
             ["readable-stream", "npm:3.6.2"],\
             ["semver", "npm:7.8.6"]\
           ],\
